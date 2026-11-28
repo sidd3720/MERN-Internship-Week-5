@@ -1,0 +1,19 @@
+{
+  "name": "day-2-npm-modular-programming",
+  "version": "1.0.0",
+  "description": "Week 5 Day 2 Node.js Internship",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
